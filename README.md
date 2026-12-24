@@ -9,7 +9,7 @@
 <a href="mailto:arjunreddykadari89@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 <a href="https://linkedin.com/in/arjun-reddy-95ba4934a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://github.com/arjunreddy0729"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://arjun-portfolio-tawny.vercel.app/en"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://arjunreddykadari.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
 </p>
 
 ---
@@ -84,5 +84,5 @@ I'm a Master's student in **Computer Science at Stevens Institute of Technology*
 <a href="mailto:arjunreddykadari89@gmail.com">Email</a> •
 <a href="https://linkedin.com/in/arjun-reddy-95ba4934a">LinkedIn</a> •
 <a href="https://github.com/arjunreddy0729">GitHub</a> •
-<a href="https://arjun-portfolio-tawny.vercel.app/en">Portfolio</a>
+<a href="https://arjunreddykadari.dev">Portfolio</a>
 </p>
